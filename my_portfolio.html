@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Jensen</title>
+<style>
+    /* Reset & Fonts */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background-color: #0d0d0d;
+        color: white;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+        background: #0d0d0d;
+    }
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    nav {
+        display: flex;
+        gap: 30px;
+    }
+
+    nav a {
+        color: white;
+        font-size: 14px;
+    }
+
+    .menu-toggle {
+        display: none;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px;
+    }
+
+    .hero-text {
+        max-width: 500px;
+    }
+
+    .hero-text h2 {
+        font-size: 24px;
+        font-weight: normal;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+        color: white;
+    }
+
+    .hero-text h3 {
+        font-size: 30px;
+        font-weight: bold;
+        color: white;
+    }
+
+    .btn-group {
+        margin-top: 20px;
+        display: flex;
+        gap: 15px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+
+    .btn-primary {
+        background-color: #ff4d30;
+        color: white;
+    }
+
+    .btn-outline {
+        border: 1px solid white;
+        color: white;
+        background: transparent;
+    }
+
+    .hero img {
+        max-width: 300px;
+        border-radius: 10px;
+    }
+
+    /* Skills Bar */
+    .skills {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        background-color: #111;
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .skills span {
+        color: #999;
+    }
+
+    /* About Section */
+    .about {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 50px;
+        gap: 30px;
+    }
+
+    .about-card {
+        text-align: center;
+        max-width: 200px;
+    }
+
+    .about-text {
+        max-width: 500px;
+    }
+
+    .about-text h2 {
+        margin-bottom: 10px;
+    }
+
+    .stats {
+        margin-top: 20px;
+        display: flex;
+        gap: 20px;
+    }
+
+    .stat {
+        text-align: center;
+    }
+
+    .stat h3 {
+        color: #ff4d30;
+        font-size: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        nav {
+            display: none;
+            flex-direction: column;
+            background: #111;
+            padding: 10px;
+        }
+        nav.show {
+            display: flex;
+        }
+        .menu-toggle {
+            display: block;
+        }
+        .hero {
+            text-align: center;
+            justify-content: center;
+        }
+        .about {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>sai krishna</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Hello<span style="color:red;">.</span></h2>
+        <h1>I'm Jensen</h1>
+        <h3>Software Developer</h3>
+        <div class="btn-group">
+            <button class="btn btn-primary">Got a project?</button>
+            <button class="btn btn-outline">My resume</button>
+        </div>
+    </div>
+    <img src="https://via.placeholder.com/300x350" alt="Jensen">
+</section>
+
+<div class="skills">
+    <span>HTML5</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Node.js</span>
+    <span>React</span>
+    <span>Git</span>
+    <span>GitHub</span>
+</div>
+
+<section class="about">
+    <div class="about-card">
+        <h3>💻</h3>
+        <p>Website Development</p>
+    </div>
+    <div class="about-card">
+        <h3>📱</h3>
+        <p>App Development</p>
+    </div>
+    <div class="about-card">
+        <h3>☁</h3>
+        <p>Website Hosting</p>
+    </div>
+    <div class="about-text">
+        <h2>About me</h2>
+        <p>I started my software journey from photography. Through that, I learned to love the process of creating from scratch. Since then, this has led me to software development as it fulfills my love for learning and building things.</p>
+        <div class="stats">
+            <div class="stat">
+                <h3>120+</h3>
+                <p>Completed Projects</p>
+            </div>
+            <div class="stat">
+                <h3>95%</h3>
+                <p>Client satisfaction</p>
+            </div>
+            <div class="stat">
+                <h3>10+</h3>
+                <p>Years of experience</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    function toggleMenu() {
+        document.querySelector('nav').classList.toggle('show');
+    }
+</script>
+
+</body>
+</html>
